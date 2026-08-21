@@ -1,0 +1,6 @@
+{
+  "name": "HexChord",
+  "description": "An interactive music theory and chord progression visualization tool designed on a hexagonal harmonic grid. Hear intervals, build progressions, and export compositions as MIDI files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
